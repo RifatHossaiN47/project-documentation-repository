@@ -1,86 +1,88 @@
-# Repository Projects Documentation
+# Engineering Projects & Architecture Documentation
 
-This workspace contains documentation repositories for multiple academic and personal projects.
-
-## 📂 Projects
-
-### 1. CUET FoodExpress
-
-**Repository**: `Cuet-foodexpress`  
-**GitHub**: [cuet-foodexpress-docs](https://github.com/RifatHossaiN47/cuet-foodexpress-frontend)  
-**Description**: Documentation and presentation materials for a food delivery application designed for the CUET campus community, providing convenient food ordering and delivery services for students and staff.
-
-**Live Demo**: https://cuet-foodexpress-w3.web.app
-
-**Contents**:
-
-- Project presentation slides
-- Project poster
-- Supporting documentation
+A centralized repository containing technical documentation, system architecture designs, database relational models, UI/UX assets, and project presentations for software engineering projects developed at **Chittagong University of Engineering & Technology (CUET)**.
 
 ---
 
-### 2. MyCUETBus
+## 🚀 Projects Overview
 
-**Repository**: `MyCUETBus`  
-**Description**: Comprehensive documentation for a mobile application designed to manage and track CUET university bus services with real-time tracking, schedule management, and notice board functionality.
-
-**Key Features**:
-
-- Real-time bus tracking on map
-- Bus schedule management
-- Notice board for announcements
-- User authentication and profile management
-- Contact and support system
-
-**Contents**:
-
-- Complete project presentation and report
-- UX/UI design files
-- Application screenshots (12 screens)
-- Android resource files and assets
-- Logo and branding materials
+| Project | Primary Focus & Stack | Quick Links | Documentation | Codebase |
+|---|---|---|---|---|
+| **Stadium Ticket Management System** | Multi-role stadium logistics, event scheduling & ticket bookings.<br>`Java 17` `Spring Boot 3` `MySQL` `Thymeleaf` | [Live App](https://stadium-ticket-management-system-production.up.railway.app/) • [Video Walkthrough](https://youtu.be/Pm1IqnuoN1U) | [Docs & Diagrams](./Stadium%20Ticket%20Mngmnt%20Docs/) | [GitHub Repo](https://github.com/RifatHossaiN47/Stadium-Ticket-Management-System) |
+| **CUET FoodExpress** | Campus food delivery platform for university students and cafeteria vendors.<br>`React` `JavaScript` `Firebase` | [Live Web App](https://cuet-foodexpress-w3.web.app) | [Docs & Slides](./Cuet-foodexpress/) | [GitHub Repo](https://github.com/RifatHossaiN47/cuet-foodexpress-frontend) |
+| **MyCUETBus** | Mobile transit system for real-time university bus tracking and schedule announcements.<br>`Android` `Java/Kotlin` `Google Maps API` | [UI Screens & Assets](./MyCUETBus/#application-screenshots) | [Docs & UI Assets](./MyCUETBus/) | [GitHub Repo](https://github.com/RifatHossaiN47/MyCUETBus) |
 
 ---
 
-### 3. Stadium Ticket Management System
+## 📌 Featured Projects
 
-**Repository**: `Stadium Ticket Mngmnt Docs`  
-**GitHub**: [Stadium-Ticket-Management-System](https://github.com/RifatHossaiN47/Stadium-Ticket-Management-System)  
-**Description**: Comprehensive documentation for a stadium ticket management system built with Spring Boot and JPA/Hibernate, featuring user management, event booking, seat selection, and payment processing.
+### 1. Stadium Ticket Management System
+A full-stack, role-based platform that unifies stadium event operations between spectators, event organizers, and commercial vendors.
 
-**Video Presentation**: [Watch on YouTube](https://youtu.be/Pm1IqnuoN1U?si=zHqZZieQjSDt9U8I)
-
-**Technology Stack**:
-
-- Backend: Spring Boot, Java
-- Database: JPA/Hibernate
-- Architecture: RESTful API
-
-**Contents**:
-
-- Project presentation (PowerPoint + Video)
-- Project proposals and final report
-- ER diagrams (conceptual and relational)
-- Database relational mapping documents
-- Implementation screenshots
-- Architecture diagrams
+- **Problem Solved:** Coordinates match and concert scheduling, real-time seat inventory, cart checkout, and vendor stall reservations across multiple physical stadiums.
+- **Key Engineering Deliverables:**
+  - Relational mapping specifications & reverse-engineered ER diagrams
+  - JPA repository layer with HikariCP connection pooling
+  - Profile-based environment management (`dev` for local MySQL, `prod` for cloud deployment)
+- **Direct Resources:** [Slide Deck & Reports](./Stadium%20Ticket%20Mngmnt%20Docs/) • [YouTube Presentation](https://youtu.be/Pm1IqnuoN1U) • [Live Deployment](https://stadium-ticket-management-system-production.up.railway.app/)
 
 ---
 
-## 📋 Repository Structure
+### 2. CUET FoodExpress
+A web-based campus food ordering and delivery solution built specifically for the CUET university community.
 
-```
+- **Problem Solved:** Reduces long lines and ordering friction during rush hours by allowing students and faculty to order meals directly from campus cafeterias.
+- **Key Engineering Deliverables:**
+  - Real-time order state management with Firebase backend integration
+  - Responsive mobile-first UI for campus patrons
+  - Complete project presentation slides and visual summary
+- **Direct Resources:** [Live Application](https://cuet-foodexpress-w3.web.app) • [Presentation Slides](./Cuet-foodexpress/presentation.pptx) • [Frontend Repo](https://github.com/RifatHossaiN47/cuet-foodexpress-frontend)
+
+---
+
+### 3. MyCUETBus
+A mobile transit companion providing real-time bus tracking and route schedule management for university commuters.
+
+- **Problem Solved:** Eliminates uncertainty around university bus timings through live location tracking, departure schedules, and push notifications for route changes.
+- **Key Engineering Deliverables:**
+  - High-fidelity UX/UI design system and interactive mockups (12 production screens)
+  - Android application asset pack, brand design, and map integration architecture
+  - In-depth project report detailing route planning and user authentication
+- **Direct Resources:** [UI Design Source Files](./MyCUETBus/design/) • [Application Screenshots](./MyCUETBus/#application-screenshots) • [Source Code](https://github.com/RifatHossaiN47/MyCUETBus)
+
+---
+
+## 📂 Repository Structure
+
+```text
 Repo Projects Docs/
-├── Cuet-foodexpress/           # Food delivery app documentation
-├── MyCUETBus/                  # Bus tracking app documentation
-└── Stadium Ticket Mngmnt Docs/ # Ticket management system documentation
+├── Stadium Ticket Mngmnt Docs/    # Spring Boot ticket management documentation
+│   ├── ER-Diagram-Conceptual.pdf  # Conceptual & relational database diagrams
+│   ├── Database-Table-Structure.png
+│   ├── Project-Final-Report.pdf   # Complete academic technical report
+│   └── Stadium-Ticket-Management-System-Presentation.pptx
+├── Cuet-foodexpress/              # Campus food delivery documentation
+│   ├── presentation.pptx          # Project demonstration slide deck
+│   └── README.md
+└── MyCUETBus/                     # Transit tracking mobile app documentation
+    ├── design/                    # UX/UI design source archives
+    ├── screenshots/               # Full 12-screen application interface walkthrough
+    └── assets/                    # Branding, logos, and architecture diagrams
 ```
-
-## 🎓 About
-
-These projects are part of academic coursework and personal development initiatives at Chittagong University of Engineering & Technology (CUET).
 
 ---
 
-**Last Updated**: December 2025
+## 👤 Author & Background
+
+**Md Rifat Hossen**  
+Undergraduate Student in Computer Science & Engineering  
+Chittagong University of Engineering & Technology (CUET)
+
+- **GitHub:** [@RifatHossaiN47](https://github.com/RifatHossaiN47)
+- **Profile:** [github.com/RifatHossaiN47](https://github.com/RifatHossaiN47)
+
+---
+
+## 📄 License
+
+The documentation, design assets, and architectural reports in this repository are maintained for academic, educational, and portfolio demonstration purposes.
